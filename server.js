@@ -8,5 +8,5 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 // Levantamos el servidor
 app.listen(PORT, () => {
-    console.log(`🚀 Servidor listo y corriendo en http://localhost:${PORT}`);
+    console.log(`http://localhost:${PORT}`);
 });
