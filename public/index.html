@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interfaz de Voz - Práctica HCI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <aside class="control-panel">
+            <h1>Control por Voz</h1>
+
+            <div class="instructions-card">
+                <h3>Comandos:</h3>
+                <ul class="vocab-list">
+                    <li><span class="material-symbols-outlined icon">arrow_upward</span> Arriba</li>
+                    <li><span class="material-symbols-outlined icon">arrow_downward</span> Abajo</li>
+                    <li><span class="material-symbols-outlined icon">arrow_back</span> Izquierda</li>
+                    <li><span class="material-symbols-outlined icon">arrow_forward</span> Derecha</li>
+                </ul>
+            </div>
+
+            <button id="btnStart" class="mic-btn">
+                <span id="btnIcon" class="material-symbols-outlined">mic</span>
+                <span id="btnText">Iniciar Micrófono</span>
+            </button>
+
+            <div id="status" class="status-text">Esperando para iniciar...</div>
+
+            <div class="history-container">
+                <h3>Secuencia de Órdenes:</h3>
+                <div id="commandHistory" class="tags-area">
+                    <span class="empty-msg">Aún no hay comandos</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="grid-section">
+            <div class="grid-container" id="gridBoard">
+                <div class="bg-cell"></div>
+                <div class="bg-cell"></div>
+                <div class="bg-cell"></div>
+                <div class="bg-cell"></div>
+                <div class="bg-cell"></div>
+                <div class="bg-cell"></div>
+                <div class="bg-cell"></div>
+                <div class="bg-cell"></div>
+                <div class="bg-cell"></div>
+
+                <div id="avatar">
+                    <span class="material-symbols-outlined avatar-icon">person</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# 📦 Dependencias de Node (¡EL MÁS IMPORTANTE!)
+node_modules/
+
+# 📝 Logs de errores de npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# 💻 Archivos basura del Sistema Operativo
+# (Si alguien de tu equipo usa Mac o tú usas Windows)
+.DS_Store
+Thumbs.db
+
+# 🔐 Variables de entorno (Buena práctica a futuro)
+.env
